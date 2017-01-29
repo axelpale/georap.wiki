@@ -1,5 +1,3 @@
-# Features
-
 The first level in software modeling.
 
 ## Current
