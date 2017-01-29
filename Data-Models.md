@@ -26,6 +26,7 @@ Indices:
 
 - D14: D12 spatial index to implement quick F14 and F15
 - D15: D13 index to implement quick F14
+- D18: D16 tag index for [F30](F30). Maybe needed only with over million locations or so.
 
 ## LocationEvents
 
