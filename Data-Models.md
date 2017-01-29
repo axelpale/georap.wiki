@@ -1,2 +1,2 @@
-The [Features] yield the following requirements for data:
+The [features](Features) yield the following requirements for data.
 
