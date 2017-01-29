@@ -1,5 +1,9 @@
 The [features](Features) yield the following requirements for data.
 
+## Config
+
+- D17: schemaVersion
+
 ## Users
 
 Fields:
