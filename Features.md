@@ -31,3 +31,4 @@ The first level in software modeling. F## are identifiers for the features.
 - F24: List view
 - F25: Export KML, GPX, Dynamic KML
 - F26: User management
+- F27: User profile page
