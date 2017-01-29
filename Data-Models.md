@@ -6,7 +6,7 @@ Fields:
 
 - D01: name (F27)
 - D02: email (F03)
-- D03: password hash (F01)
+- D03: hash (F01)
 
 ## Locations
 
@@ -14,12 +14,28 @@ Fields:
 
 - D04: id
 - D05: name (F07)
+- D12: geom (F15)
+- D13: layer (F14)
+- D16: tags (F09, [F30](F30))
+
+Indices:
+
+- D14: D12 spatial index to implement quick F14 and F15
+- D15: D13 index to implement quick F14
 
 ## LocationEvents
 
 Because F18, F21, F22.
-Also a way to implement F28 if indexed on location id
+Also a way to implement F28 if indexed on location id.
 
 Fields:
 
 - D06: time (F21)
+- D07: locationId (F28)
+- D08: type
+- D09: user
+
+Indices:
+
+- D11: D06 order by time to implement F21
+- D10: D07 order by location to implement F28
