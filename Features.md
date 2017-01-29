@@ -12,6 +12,7 @@ The first level in software modeling. F## are identifiers for the features.
 - F08: Location coordinate edit
 - F09: Location tag addition and removal
 - F10: Location removal
+- F28: View location stories, file attachments, and visits
 - F11: Location story addition, edit, and removal
 - F12: Location attachment addition and removal
 - F13: Location visit addition, edit, and removal
