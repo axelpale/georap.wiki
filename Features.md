@@ -36,3 +36,4 @@ The first level in software modeling. F## are identifiers for the features.
 - F29: Free text search
 - [F30](F30): Filter by tags
 - F31: Filter by visits
+- F32: User activity (within F27)
