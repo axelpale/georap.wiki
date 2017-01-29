@@ -2,6 +2,13 @@
 
 - /
 - /assets
+- /api/locations/:id/attachments
+- /account/login
+- /account/changePassword
+- /account/sendResetPasswordEmail
+- /account/resetPassword
+- /account/sendInviteEmail
+- /account/singup
 - /login
 - /logout
 - /invite
@@ -9,6 +16,10 @@
 - /signup/:token
 - /reset/:token
 - /locations/:id
+- /locations/put
+- /locations/get
+- /locations/del
+- /locations/getMarkersWithin
 
 ## Future
 
