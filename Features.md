@@ -1,33 +1,33 @@
-The first level in software modeling.
+The first level in software modeling. F## are identifiers for the features.
 
 ## Current
 
-- Login
-- Logout
-- Password recovery
-- Password change
-- Invitation
-- Location creation
-- Location name edit
-- Location coordinate edit
-- Location tag addition and removal
-- Location removal
-- Location story addition, edit, and removal
-- Location attachment addition and removal
-- Location visit addition, edit, and removal
-- Marker clustering
-- Markers on map
+- F01: Login
+- F02: Logout
+- F03: Password recovery
+- F04: Password change
+- F05: Invitation
+- F06: Location creation
+- F07: Location name edit
+- F08: Location coordinate edit
+- F09: Location tag addition and removal
+- F10: Location removal
+- F11: Location story addition, edit, and removal
+- F12: Location attachment addition and removal
+- F13: Location visit addition, edit, and removal
+- F14: Marker clustering
+- F15: Markers on map
 
 ## Future
 
-- Photo thumbnailing
-- Email change
-- Real-time updates
-- Custom markers
-- Tag icons
-- Latest activity
-- User ranking
-- Search Filter
-- List view
-- Export KML, GPX, Dynamic KML
-- User management
+- F16: Photo thumbnailing
+- F17: Email change
+- F18: Real-time updates
+- F19: Custom markers
+- F20: Tag icons
+- F21: Latest activity
+- F22: User ranking
+- F23: Search Filter
+- F24: List view
+- F25: Export KML, GPX, Dynamic KML
+- F26: User management
