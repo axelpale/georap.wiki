@@ -28,8 +28,11 @@ The first level in software modeling. F## are identifiers for the features.
 - F20: Tag icons
 - F21: Latest activity
 - F22: User ranking
-- F23: Search Filter
-- F24: List view
+- F23: Search Filter view
+- F24: List view (maybe equal to F23)
 - F25: Export KML, GPX, Dynamic KML
 - F26: User management
 - F27: User profile page
+- F29: Free text search
+- F30: Filter by tags
+- F31: Filter by visits
