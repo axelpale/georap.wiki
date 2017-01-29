@@ -37,8 +37,9 @@ Fields:
 
 - D06: time (F21)
 - D07: locationId (F28)
-- D08: type
-- D09: user
+- D08: type alias dataSchema
+- D09: user (F22, F32)
+- D19: data
 
 Indices:
 
