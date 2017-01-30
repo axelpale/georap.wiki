@@ -1,5 +1,6 @@
 TresDB Wiki
 
 - [Features](Features)
-- [Database models](Database Models)
+- [Client models](Client models)
 - [Routes](Routes)
+- [Database models](Database Models)
