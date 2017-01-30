@@ -29,3 +29,21 @@
 - R24: /users/:name (F27, F32)
 - R25: /search (F23, F24)
 - R26: /export (F33)
+
+## Proposition
+
+- /
+- /recent
+- /users
+- /api
+  - /locations
+  - /locations/:id
+  - /attachments
+  - /attachments/:id
+  - /visits
+  - /visits/:id
+  - /stories
+  - /stories/:id
+  - /users
+  - /users/:id
+  - /uploads
