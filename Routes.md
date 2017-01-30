@@ -33,17 +33,42 @@
 ## Proposition
 
 - /
-- /recent
+- /account/login
+- /account/logout
+- /account/email
+- /account/password
+- /account/password/reset/:token
+- /account/invitation (send invitation)
+- /account/invitation/:token (receive invitation)
+- /events
+- /locations/:id
+- /locations/:id/exports/gpx
+- /locations/:id/exports/kml
 - /users
+- /users/:name
+- /search
+- /exports (page for full db exports)
+- /exports/gpx
+- /exports/kml
+- /exports/kml/network (dynamic kml of the full db)
+- /assets
 - /api
-  - /locations
-  - /locations/:id
-  - /attachments
-  - /attachments/:id
+  - /events GET
+  - /events/:id GET
+  - /account/login POST
+  - /account/password POST
+  - /account/reset/email POST
+  - /account/reset
+  - /account/invitation/email POST
+  - /markers GET
+  - /locations PUSH
+  - /locations/:id GET, PUSH, DEL
+  - /attachments GET, PUSH
+  - /attachments/:id GET, DEL
   - /visits
-  - /visits/:id
+  - /visits/:id GET, PUSH, DEL
   - /stories
   - /stories/:id
   - /users
-  - /users/:id
-  - /uploads
+  - /users/:name
+  - /uploads POST
