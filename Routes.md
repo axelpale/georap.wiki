@@ -80,6 +80,7 @@
 
 ### SocketIO JSON
 
+- /api/events
 - /api/markers
 - /api/locations
 - /api/locations/:id
