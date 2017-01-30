@@ -32,6 +32,8 @@
 
 ## Proposition
 
+### HTML
+
 - /
 - /account/login
 - /account/logout
@@ -52,6 +54,9 @@
 - /exports/kml
 - /exports/kml/network (dynamic kml of the full db)
 - /assets
+
+### JSON
+
 - /api
   - /events GET
   - /events/:id GET
@@ -72,3 +77,10 @@
   - /users
   - /users/:name
   - /uploads POST
+
+### SocketIO JSON
+
+- /api/markers
+- /api/locations
+- /api/locations/:id
+- /api/users
