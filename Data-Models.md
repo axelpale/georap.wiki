@@ -28,9 +28,10 @@ Indices:
 - D15: D13 index to implement quick F14
 - D18: D16 tag index for [F30](F30). Maybe needed only with over million locations or so.
 
-## LocationEvents
+## Events
 
-Because F18, F21, F22.
+Or LocationEvents.
+Needed because F18, F21, F22.
 Also a way to implement F28 if indexed on location id.
 
 Fields:
