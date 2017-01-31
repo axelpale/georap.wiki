@@ -31,9 +31,21 @@ See F01.
 ## Open a location and edit the coordinates
 
 Main questions to answer:
+- how is a location formed
 - how is the edit sent to server
 - how the edit propagates to other users
 - how the views of the editor response to the change
+
+1. User clicks on a marker, Map emits location_focus event
+1. Router reacts to the event by going to /location/:id
+1. Route is defined to fetch Location model and open Location View
+1. Card asks Location View to render itself.
+   - Problem: Location view cannot render itself without Card
+   - Solution: Card should give Location View only a DOM mounting point.
+1. Card commands Location View to bind itself.
+   - Problem: in case of rerender, View should know to rebind.
+   - Solution: Card only gives the mounting point, View takes care of the rest.
+1. Foo
 
 ## Attachment upload
 
