@@ -57,12 +57,12 @@ If database changes, server emits to client about the changes
 
 Events and their properties:
 
-- locations_location_created
+- location_created
   - locationId
   - clientGeneratedId
   - username
   - serverTimestamp
-- locations_location_removed
+- location_removed
   - locationId
   - clientGeneratedId
   - username
@@ -86,10 +86,15 @@ Events and their properties:
 - location_visit_created
 - location_visit_changed
 - location_visit_removed
-- users_signup
-- users_login
+- user_created
   - username
   - serverTime
-- users_logout
+- user_login
   - username
   - serverTime
+- user_logout
+  - username
+  - serverTime
+- event_created
+  - serverTime
+  - event
