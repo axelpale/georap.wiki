@@ -99,12 +99,12 @@ Events and their properties:
 - user_created
   - username
   - serverTime
-- user_login
+- user_logged_in
   - username
   - serverTime
-- user_logout
+- user_logged_out
   - username
   - serverTime
-- event_created
+- event_created (?)
   - serverTime
   - event
