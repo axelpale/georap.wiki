@@ -9,6 +9,7 @@ Emits changes:
 
 ## Markers
 
+
 ## Payments
 
 Get:
@@ -20,18 +21,19 @@ Emits changes
 - payment successful
 
 
-## Users
+## Accounts
 
 Methods:
 
-- getUser(String email)
+- getUser(String name)
+- getAccount(String email)
 
 Emits changes:
 
 - user created
 - user banned
 
-## User
+## Account
 
 Methods:
 
