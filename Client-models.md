@@ -1,5 +1,13 @@
-- Account
-- Events
-- Locations
-- Markers
-- Users
+## Account
+
+## Events
+
+## Locations
+
+## Markers
+
+Methods:
+
+- getWithin
+
+## Users
