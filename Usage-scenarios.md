@@ -2,6 +2,8 @@
 
 See F01.
 
+Steps:
+
 1. User types in service root URL
 1. Server receives the request
 1. Server responses with the single page app (SPA)
@@ -31,10 +33,13 @@ See F01.
 ## Open a location and edit the coordinates
 
 Main questions to answer:
+
 - how is a location formed
 - how is the edit sent to server
 - how the edit propagates to other users
 - how the views of the editor response to the change
+
+Steps:
 
 1. User clicks on a marker, Map emits location_focus event
 1. Router reacts to the event by going to /location/:id
