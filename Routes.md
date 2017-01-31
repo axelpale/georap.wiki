@@ -67,7 +67,9 @@
   - /account/invitation/email POST
   - /markers GET
   - /locations PUSH
-  - /locations/:id GET, PUSH, DEL
+  - /locations/:id GET, DEL
+  - /locations/:id/name PUSH
+  - /locations/:id/coordinates PUSH
   - /attachments GET, PUSH
   - /attachments/:id GET, DEL
   - /visits
