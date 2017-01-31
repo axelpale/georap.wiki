@@ -1,9 +1,3 @@
-## Account
-
-Emits changes:
-
-- logins
-
 ## Events
 
 ## Locations
@@ -28,7 +22,17 @@ Emits changes
 
 ## Users
 
+Methods:
+
+- getUser(String email)
+
 Emits changes:
 
 - user created
 - user banned
+
+## User
+
+Methods:
+
+- validatePassword(String password)
