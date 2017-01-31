@@ -30,7 +30,7 @@ Steps:
 1. Server responses with the markers
 1. ...
 
-## Open a location and edit the coordinates
+## Open a location, notice a change in coordinates, and edit the coordinates
 
 Main questions to answer:
 
@@ -47,10 +47,39 @@ Steps:
 1. Card asks Location View to render itself.
    - Problem: Location view cannot render itself without Card
    - Solution: Card should give Location View only a DOM mounting point.
+   - Problem: what if the mounting point does not yet exist as is the case with nested views
+   - Solution: parent view must create a DOM node for each child view.
 1. Card commands Location View to bind itself.
    - Problem: in case of rerender, View should know to rebind.
    - Solution: Card only gives the mounting point, View takes care of the rest.
-1. Foo
+1. User sees the Location form.
+1. Somewhere else another user changes the coordinates.
+1. The change propagates to Location Model. Location Model listens Events Model for new location events.
+1. Location Model emits the change
+1. View listens for the changes and updates the rendered HTML accordingly
+1. User notices a change in the value.
+1. User wants to modify the value more and presses on edit button. Form opens.
+1. User inputs new values and submits the form
+1. Location View places a loading animation near coordinates
+1. Location View closes the form.
+1. Location view calls Model setCoordinates
+1. Model does HTTP POST /api/locations/:id/coordinates
+1. Server validates the request
+1. Server calls Locations Model for the location and gets Location Model
+1. Server asks Location Model to setCoordinates
+1. Location Model updates the document in DB
+1. Location Model calls Events Model to add a document about the new coordinates
+1. Event Model stores the Event doc to db and broadcasts it to all users
+1. Location Model returns
+1. Server does success response. No data is attached to the response.
+1. On SPA, Location Model receives success response and calls success callback
+1. On Location View, success callback is executed and form closed.
+1. Note that the loading animation does not yet change, only until the Event has been received.
+1. On SPA, Events Model receives the broadcasted event
+1. A handler in Location Model is triggered and the Model updated.
+1. Location Model emits the change
+1. Location View reacts to the change and updates the coordinates. The loading animation is removed.
+1. On the background, Map View listens Markers Model that listens Events Model and thus reacts by updating the correct marker on the map.
 
 ## Attachment upload
 
