@@ -1,6 +1,16 @@
+## Delta vs REST
+
+- Deltas when no private response is required
+- REST HTTP when a private response is required:
+  - login, jwt token reveal
+  - invitation, email successful
+  - invitation, form ok
+  - password reset
+  - file upload, upload successful, file id revela
+
 ## From clients to server
 
-Client emits these events to server. Server may or may not approve them. If approves, the events cause modifications to location collection and possibly other collections
+Client emits these events to server. Server may or may not approve them. If approves, the events cause modifications to location collection and possibly other collections. Client is responsible for correctly formatted messages.
 
 Events and their properties:
 
