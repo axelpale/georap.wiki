@@ -17,4 +17,8 @@ See F01.
 1. Handler calls user.validatePassword(password)
 1. Handler sends a success response JSON with JWT token
 1. SPA Account model receives the response
-1. 
+1. SPA Account model stores the token
+1. SPA Account model emits login successful and returns
+1. SPA Login view closes
+
+## S02
