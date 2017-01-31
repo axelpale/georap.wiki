@@ -1,5 +1,11 @@
 ## Events
 
+Parameters:
+
+- db, to store events
+- io, to broadcast events
+
+
 ## Locations
 
 Emits changes:
