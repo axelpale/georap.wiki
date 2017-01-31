@@ -38,3 +38,4 @@ The first level in software modeling. F## are identifiers for the features.
 - F31: Filter by visits
 - F32: User activity (within F27)
 - F33: Export dynamic KML for Google Earth
+- F34: Annual payments
