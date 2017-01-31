@@ -1,0 +1,18 @@
+## S01: Successful login
+
+See F01.
+
+1. User types in service root URL
+1. Server receives the request
+1. Server responses with the single page app
+1. Browser loads the single page app
+1. SPA runs the router
+1. SPA router redirects to /account/login
+1. SPA opens Login view
+1. User types in email and password and submits
+1. Login view requests Account model for log in
+1. Account model does HTTP POST /api/account/login
+1. Server routes it to Account Login handler
+1. Handler calls Account model for the user: Users.getUser(email)
+1. Handler hashes the password and compares with a document in collection Users
+1. 
