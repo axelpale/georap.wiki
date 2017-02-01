@@ -42,6 +42,10 @@
     - data.js
     - handlers.js
     - routes.js
+  - payments/
+    - data.js
+    - handlers.js
+    - routes.js
   - users/
     - data.js
     - handlers.js
