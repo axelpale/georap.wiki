@@ -1,6 +1,12 @@
 
 - api/
   - account/
+    - templates/
+      - inviteEmail.ejs
+      - resetEmail.ejs
+    - specs/
+      - fixtures/small.js
+      - handlers.spec.js
     - data.js
     - handlers.js
     - routes.js
@@ -9,12 +15,28 @@
     - handlers.js
     - routes.js
   - files/
+    - lib/uploads.js
     - data.js
     - handlers.js
     - routes.js
   - locations/
+    - schemas/
+    - specs/
+      - fixtures/
+        - single.js
+        - small.js
+      - data.spec.js
+      - handlers.spec.js
+      - schemas.spec.js
+    - handlers/
+      - lib/
+        - attachmentPaths.js
+        - handleObjectId.js
+        - handleToken.js
+        - prepareForClient.js
+        - prepareForData.js
+      - index.js
     - data.js
-    - handlers.js
     - routes.js
   - markers/
     - data.js
@@ -24,6 +46,7 @@
     - data.js
     - handlers.js
     - routes.js
+  - errors.js
   - routes.js
 - services/
   - db.js
