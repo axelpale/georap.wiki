@@ -48,6 +48,9 @@
     - routes.js
   - errors.js
   - routes.js
+- client/
+  - handlers.js
+  - routes.js
 - services/
   - db.js
   - hostname.js
