@@ -14,6 +14,15 @@ Client emits these events to server. Server may or may not approve them. If appr
 
 Events and their properties:
 
+- location_create
+  - clientGeneratedId
+  - username/token
+  - lat
+  - lng
+- location_remove
+  - locationId
+  - clientGeneratedId
+  - username
 - location_name_change
   - locationId
   - clientGeneratedId
