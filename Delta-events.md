@@ -25,9 +25,10 @@ Events and their properties:
   - username
 - location_name_change
   - locationId
-  - clientGeneratedId
   - username
-  - changedName
+  - data
+    - oldName
+    - newName
 - location_geom_change
   - locationId
   - username
