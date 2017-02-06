@@ -26,9 +26,7 @@ Events and their properties:
 - location_name_change
   - locationId
   - username
-  - data
-    - oldName
-    - newName
+  - changedName
 - location_geom_change
   - locationId
   - username
