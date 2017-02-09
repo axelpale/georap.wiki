@@ -93,6 +93,11 @@ Events and their properties:
   - oldName
   - newName
 - location_geom_changed
+  - locationId
+  - username
+  - serverTimestamp
+  - oldGeom
+  - newGeom
 - location_tags_changed
 - location_attachment_created
   - attachmentId
