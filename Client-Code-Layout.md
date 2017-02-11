@@ -1,5 +1,6 @@
 Note difference:
 - Models vs functional DAL
+- Events and state: location events vs content entries
 
 Views
 - Component, initialized with DOM node.
