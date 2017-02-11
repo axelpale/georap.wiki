@@ -10,7 +10,7 @@ Steps:
 1. Browser loads SPA
 1. SPA runs the router
 1. SPA router redirects to /account/login
-1. SPA opens Login view
+1. The route opens Login view
 1. User types in email and password and submits
 1. Login view requests Account model for log in
 1. Account model does HTTP POST /api/account/login
