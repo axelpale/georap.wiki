@@ -16,3 +16,14 @@ DAL for Server API: Stores & Event listeners:
 - Location store (is api and also a cache)
 
 Routes
+
+Structure:
+
+- stores/
+  - locations.js, singleton
+  - users.js, singleton
+- views/
+- app.js
+- router.js, singleton
+- index.html
+- index.js
