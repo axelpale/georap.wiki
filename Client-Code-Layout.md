@@ -1,10 +1,10 @@
 Note difference:
-  Models vs functional DAL
+- Models vs functional DAL
 
 Views
-  Component, initialized with DOM node.
-  Emits 'rendered'
-  Takes care of requesting data and stuff.
+- Component, initialized with DOM node.
+- Emits 'rendered'
+- Takes care of requesting data and stuff.
 
 DAL for Server API
 
