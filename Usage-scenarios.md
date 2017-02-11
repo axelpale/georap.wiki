@@ -7,7 +7,7 @@ Steps:
 1. User types in service root URL
 1. Server receives the request
 1. Server responses with the single page app (SPA)
-1. Browser loads the single page app
+1. Browser loads SPA
 1. SPA runs the router
 1. SPA router redirects to /account/login
 1. SPA opens Login view
