@@ -1,2 +1,18 @@
 Note difference:
   Models vs functional DAL
+
+Views
+  Component, initialized with DOM node.
+  Emits 'rendered'
+  Takes care of requesting data and stuff.
+
+DAL for Server API
+
+Stores & Event listeners:
+
+- Events store (is api)
+- Users store (is api)
+- Markers store (is api and also a cache)
+- Location store (is api and also a cache)
+
+Routes
