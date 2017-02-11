@@ -6,9 +6,9 @@ Views
 - Emits 'rendered'
 - Takes care of requesting data and stuff.
 
-DAL for Server API
 
-Stores & Event listeners:
+
+DAL for Server API: Stores & Event listeners:
 
 - Events store (is api)
 - Users store (is api)
