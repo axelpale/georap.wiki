@@ -23,8 +23,45 @@ Structure:
 - stores/
   - locations.js, singleton
   - users.js, singleton
+  - events.js, singleton
 - views/
 - app.js
 - router.js, singleton
 - index.html
 - index.js
+
+stores/events.js:
+- init(callback)
+- getRecent(page, num, callback)
+- getOlderThan(time, num, callback)
+
+stores/locations.js
+- init(callback)
+- getOne
+
+stores/account.js
+- getToken()
+- login()
+- logout()
+- changePassword()
+- sendResetPasswordEmail
+- resetPassword
+- sendInviteEmail
+- signup(token, username, password, callback)
+- isLoggedIn()
+- getToken()
+- getUser()
+- getName()
+
+stores/mapStateStore.js
+- init(defaultState)
+- update(state)
+- isEmpty()
+- get()
+
+connection/io.js
+- init(callback)
+- get()
+
+connection/storage.js
+- module for localstorage
